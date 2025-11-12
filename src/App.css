@@ -8,7 +8,7 @@ body{
   color: #f5e9da;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   min-height: 100vh;
 }
 
@@ -19,14 +19,16 @@ body{
   margin: 0 auto;
   padding: 1rem;
 }
+
 .app-container{
-  width: 400px;
+  max-width: 400px;
+  width: 90%;
   background-color: #5a3a36;
   border-radius: 16px;
-  padding: 30px;
-  margin-top: 50px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-
+  padding: 20px;
+  margin-top: 40px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
 }
 
 .app-container img{
@@ -153,8 +155,10 @@ body{
 /*===== Mobile Responsive ======*/
 
 @media(max-width: 600px){
-  .app{
-    padding: 0.5rem;
+  .app-container{
+    width: 95%;
+    margin: 20px auto;
+    padding: 15px;
   }
 
   .app-title{
