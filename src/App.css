@@ -1,38 +1,189 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* ===== Global Style ===== */
+body{
+  background-image: url("https://www.transparenttextures.com/patterns/food.png");
+  background-color: #4b2e2b;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  color: #f5e9da;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   min-height: 100vh;
+}
+
+/* ===== App Container ===== */
+.app{
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.app-container{
+  width: 400px;
+  background-color: #5a3a36;
+  border-radius: 16px;
+  padding: 30px;
+  margin-top: 50px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+}
+
+.app-container img{
+  width: 20%;
+  height: auto;
+  margin-right: 190px;
+}
+
+.app-container img:last-child{
+  margin-right: 0;
+}
+/* ===== Title ===== */
+.app-title{
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #f5e9da;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.date-display{
+  font-size: 1rem;
+  color: #fefae0;
+  margin-top: -5px;
+  margin-bottom: 20px;
+  text-align: end;
+  opacity: 0.8;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* ===== Input Area ===== */
+.input-area{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4b2e2b;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.todo-input{
+  width: 75%;
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  background-color: #5a3825;
+  color: #f5e9da;
+  border-bottom: 2px solid #ead7c3;
+}
+
+.todo-input::placeholder{
+  color: #c9b6a3;
+}
+
+.add-btn{
+  padding: 10px 20px;
+  background-color: #c08967;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-btn:hover{
+  background-color: #d6a77a;
+  transform: scale(1.05);
+}
+
+/* ===== Todo List ===== */
+.todo-list{
+  margin-top: 25px;
   display: flex;
   flex-direction: column;
+  gap: 12px;
+}
+
+/* ===== Todo Item ===== */
+.todo-item{
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 10px;
+  background-color: #4b2e2b;
+  padding: 12px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.todo-item:hover{
+  background-color: #6a4845;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.checkbox{
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ead7c3;
+  border-radius: 50%;
+}
+
+.todo-text{
+  flex: 1;
+  font-size: 1.1rem;
+  color: #f5e9da;
+  transition: all 0.3s ease;
+}
+
+/* ===== Completed Task ===== */
+.completed .todo-text{
+  text-decoration: line-through;
+  color: #c9b6a3;
+  opacity: 0.7;
+}
+
+.completed .checkbox{
+  background-color: #c08967;
+  border-color: #c08967;
+}
+
+/*===== Mobile Responsive ======*/
+
+@media(max-width: 600px){
+  .app{
+    padding: 0.5rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  .app-title{
+    font-size: 1.6rem;
+  }
+
+  .date-display{
+    font-size: 0.9rem;
+  }
+
+  .todo-input{
+    width: 100%;
+    font-size: 1rem;
+    padding: 10px;
+  }
+
+  .add-btn{
+    width: 100%;
+    margin-top: 10px;
+    font-size: 1rem;
+  }
+
+  .todo-item{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .todo-text{
+    font-size: 1rem;
+    margin-left: 0;
   }
 }
